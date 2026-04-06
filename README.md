@@ -1,36 +1,55 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Polleria Snubi
 
-## Getting Started
+Sistema para pedidos online y panel administrativo para una polleria.
 
-First, run the development server:
+## Estado actual
+
+Dia 1 completado:
+
+- Base creada con Next.js 16 + TypeScript + Tailwind CSS.
+- Estructura inicial para tienda, auth y admin.
+- Scripts de lint y formato configurados.
+- Variables de entorno de ejemplo preparadas.
+
+## Requisitos
+
+- Node.js 20+
+- npm 10+
+
+## Comandos
 
 ```bash
+npm install
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Calidad:
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+```bash
+npm run lint
+npm run format
+npm run format:check
+```
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+Build:
 
-## Learn More
+```bash
+npm run build
+```
 
-To learn more about Next.js, take a look at the following resources:
+## Estructura inicial
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+- `src/app/(shop)/menu`: vista publica de menu (placeholder)
+- `src/app/(shop)/carrito`: carrito (placeholder)
+- `src/app/(auth)/login`: inicio de sesion (placeholder)
+- `src/app/admin/dashboard`: dashboard admin (placeholder)
+- `src/app/admin/pedidos`: gestion de pedidos (placeholder)
+- `src/app/admin/productos`: gestion de productos (placeholder)
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+## Variables de entorno
 
-## Deploy on Vercel
+Revisa `.env.example` y completa `.env.local` para desarrollo local.
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+## Proximo objetivo
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+Modulo 2: catalogo y menu (categorias, productos, combos y extras con Prisma + PostgreSQL).
